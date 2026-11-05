@@ -1,0 +1,31 @@
+blob  c62573ae6fcfd40ce4d0441103f406069ef2dae9
+tree  8015943c37efa458d07eb7b8abfcc102b7bd8769
+commit fdee9c440381fdb910ccea3ec5d20cc951c98653
+
+# GET /demo.git/info/refs?service=git-upload-pack
+001e# service=git-upload-pack
+0000
+0084fdee9c440381fdb910ccea3ec5d20cc951c98653 HEAD\0side-band-64k ofs-delta agent=github-smart-http/0.1.0 symref=HEAD:refs/heads/main
+003dfdee9c440381fdb910ccea3ec5d20cc951c98653 refs/heads/main
+0000
+
+# POST /demo.git/git-upload-pack
+0068want fdee9c440381fdb910ccea3ec5d20cc951c98653 side-band-64k ofs-delta agent=github-smart-http/0.1.0
+0000
+0009done
+
+# response
+0008NAK
+001c sideband 2 (23 bytes)
+00fc sideband 1 (247 bytes) PACK version 2, 3 objects, 247 bytes
+0000
+
+# GET info/refs with Git-Protocol: version=2
+000eversion 2
+0022agent=github-smart-http/0.1.0
+0013ls-refs=unborn
+000afetch
+0012server-option
+0017object-format=sha1
+0000
+
